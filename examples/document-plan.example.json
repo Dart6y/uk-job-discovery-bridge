@@ -1,0 +1,12 @@
+{
+  "id": "REPLACE_WITH_VACANCY_ID",
+  "job_hash": "COPY_FROM_CURRENT_REVIEW_CONTEXT",
+  "profile_hash": "COPY_FROM_CURRENT_REVIEW_CONTEXT",
+  "template_layout_confirmed": false,
+  "cv_template": "templates/cv-template.docx",
+  "letter_template": "templates/letter-template.docx",
+  "cv_page_limit": 1,
+  "protected_texts": {"cv": ["Experience", "Projects", "Education", "Certifications", "Skills"]},
+  "cv_replacements": [{"from": "CV_PROFILE", "to": "Replace with supported role-specific wording", "evidence_ids": ["REPLACE_WITH_CONFIRMED_EVIDENCE_ID"]}],
+  "letter_replacements": [{"from": "LETTER_OPENING", "to": "Replace with supported role-specific wording", "evidence_ids": ["REPLACE_WITH_CONFIRMED_EVIDENCE_ID"]}]
+}

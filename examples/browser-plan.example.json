@@ -1,0 +1,7 @@
+{
+  "id": "REPLACE_WITH_VACANCY_ID",
+  "job_hash": "COPY_FROM_CURRENT_REVIEW_CONTEXT",
+  "profile_hash": "COPY_FROM_CURRENT_REVIEW_CONTEXT",
+  "fields": [{"selector": "input[name=email]", "expected_label": "Email", "profile_path": "candidate.email"}],
+  "uploads": [{"selector": "input[type=file]", "path": "documents/REPLACE_WITH_VALIDATED_PACKAGE/cv.pdf"}]
+}

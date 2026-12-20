@@ -1,0 +1,36 @@
+{
+  "prepared_on": "2026-12-20",
+  "origin": "UK Job Discovery Bridge workspace",
+  "files": [
+    {
+      "file": "core/adapters.mjs",
+      "original_relative_path": "adapters.mjs",
+      "sha256": "f34c925fa7915089511faed3b97b674aa99b3a6a9e6494494f237e99424da922",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "core/workflow.mjs",
+      "original_relative_path": "workflow.mjs",
+      "sha256": "579832f121d8af33f77d796a9191b3ba3c222791edada7ed8e38a2d3ae7fab0e",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "core/shared-lock.mjs",
+      "original_relative_path": "shared-lock.mjs",
+      "sha256": "6eff80b33d07a64dd947e46dbf8100a5ff7aea18b301bc49f912790269230c10",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "core/json-stream.mjs",
+      "original_relative_path": "automation-recurring/json-stream.mjs",
+      "sha256": "91dd1285365aea25713712d85e8fdfc60f144c2203e267b32ca2f58eeaeadb4d",
+      "unchanged_from_source": true
+    },
+    {
+      "file": "core/verification-contract.mjs",
+      "original_relative_path": "automation-2026-11-18/verification-contract.mjs",
+      "sha256": "9d0c581a7536be0477ecf211a852051d6ee964097b944bb42c9b0a52cc6828cc",
+      "unchanged_from_source": true
+    }
+  ]
+}

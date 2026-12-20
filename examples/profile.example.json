@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "confirmed": false,
+  "candidate": {"name": null, "email": null, "location": null, "links": []},
+  "preferences": {"countries": [], "roles": [], "seniority": [], "locations": [], "remote": null, "relocation": null, "salary_minimum": null, "currency": null, "start_date": null},
+  "eligibility": {"current_right_to_work": null, "permission_expiry": null, "sponsorship_now": null, "sponsorship_future": null, "driving_licence": null, "residency": null, "clearance_held": null},
+  "evidence": [],
+  "unresolved_questions": [],
+  "history_coverage": "NOT_CONFIRMED",
+  "permissions": {"live_discovery": false, "document_generation": false, "browser_form_filling": false, "application_submission": false, "schedules": false}
+}

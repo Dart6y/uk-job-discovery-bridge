@@ -1,0 +1,11 @@
+{
+  "name": "uk-job-discovery-bridge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-driven job discovery, application queue, template documents and Chrome-assisted forms",
+  "license": "MIT",
+  "engines": {"node": ">=24"},
+  "scripts": {"test": "node --test test/*.test.mjs", "demo": "node cli.mjs demo", "privacy": "node tools/privacy-check.mjs", "doctor": "node cli.mjs doctor"},
+  "dependencies": {"playwright-core": "1.61.1"}
+}

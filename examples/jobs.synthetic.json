@@ -1,0 +1,5 @@
+[
+  {"company":"Example Company","title":"Graduate QA Engineer","officialUrl":"https://careers.example.org/jobs/qa-001","requisitionId":"qa-001","location":"United Kingdom","description":"Synthetic advert: graduate role involving Python project testing, test cases and clear reporting. This is not a real vacancy.","source":"synthetic-example","verification":"UNKNOWN","completeDescription":false},
+  {"company":"Example Company","title":"Graduate QA Engineer","officialUrl":"https://careers.example.org/jobs/qa-001?utm_source=demo","requisitionId":"qa-001","location":"United Kingdom","description":"Synthetic duplicate of the same vacancy. This example makes no external request.","source":"synthetic-second-source","verification":"UNKNOWN","completeDescription":false},
+  {"company":"Example Company","title":"Graduate QA Engineer","officialUrl":"https://careers.example.org/jobs/qa-002","requisitionId":"qa-002","location":"United Kingdom","description":"Synthetic distinct requisition with the same title. Keep this separate from qa-001.","source":"synthetic-example","verification":"UNKNOWN","completeDescription":false}
+]
